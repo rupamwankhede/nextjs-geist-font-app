@@ -1,0 +1,149 @@
+:root {
+  --bg: #0f1115;
+  --surface: #151823;
+  --text: #e5e7eb;
+  --primary: #8b5cf6;
+  --muted: #9ca3af;
+  --border: #2a2f3a;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(21,24,35,0.8);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(6px);
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.nav a {
+  margin: 0 8px;
+  color: var(--muted);
+}
+.nav a.active {
+  color: var(--text);
+}
+
+.auth a, .auth .btn {
+  margin-left: 8px;
+}
+
+.content {
+  width: 100%;
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.row { display: flex; gap: 8px; align-items: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+
+.btn {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #1b1f2b;
+  color: var(--text);
+}
+.btn.primary { background: var(--primary); border-color: var(--primary); color: white; }
+
+input, select, textarea {
+  width: 100%;
+  background: #0f1322;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.muted { color: var(--muted); }
+.error { color: #f87171; }
+
+.landing .hero { text-align: center; padding: 60px 0; }
+.landing .actions { margin-top: 16px; display: flex; gap: 12px; justify-content: center; }
+.newsletter { margin-top: 20px; }
+
+.auth-container { max-width: 420px; margin: 40px auto; }
+
+.chatbot .messages { height: 240px; overflow: auto; display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
+.chatbot .message { padding: 8px 12px; border-radius: 10px; max-width: 75%; }
+.chatbot .message.user { background: #1f2937; align-self: flex-end; }
+.chatbot .message.assistant { background: #374151; align-self: flex-start; }
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
